@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #0A0A0A;
+  --color-zinc-900: #111115;
+  --color-zinc-850: #16161c;
+  --color-zinc-800: #1f1f27;
+  --color-zinc-700: #2d2d39;
+  --color-zinc-600: #4a4a5e;
+  --color-zinc-500: #64748b;
+  --color-zinc-400: #94a3b8;
+  --color-zinc-300: #cbd5e1;
+  --color-zinc-200: #e2e8f0;
+  --color-zinc-100: #f1f5f9;
+
+  --color-slate-950: #0A0A0A;
+  --color-slate-900: #111115;
+  --color-slate-850: #16161c;
+  --color-slate-800: #1f1f27;
+
+  --color-brand-bg: #0A0A0A;
+  --color-brand-card: #111115;
+  --color-brand-border: #1f1f27;
+}
+
+/* Custom visual styling to match the Elegant Dark mockup */
+body {
+  background-color: #0A0A0A;
+  color: #e2e8f0; /* slate-200 */
+}
+
+/* Custom scrollbars for a premium developer feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f1f27;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d2d39;
+}
+
+/* Soft pulse effects */
+@keyframes soft-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(0.98);
+  }
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
